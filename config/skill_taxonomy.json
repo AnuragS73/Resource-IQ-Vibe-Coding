@@ -1,0 +1,89 @@
+{
+  "core_floors": {
+    "SQL": 2,
+    "FABRIC_SETUP": 2,
+    "GENAI_KNOWLEDGE": 1,
+    "LLM_APP_DELIVERY": 2
+  },
+  "skills": [
+    "SQL",
+    "FABRIC_SETUP",
+    "GENAI_KNOWLEDGE",
+    "LLM_APP_DELIVERY",
+    "FABRIC_GENERAL",
+    "PYTHON",
+    "POWER_BI",
+    "DATA_MODELING",
+    "RAG"
+  ],
+  "roles": [
+    "DATA_ANALYST",
+    "BUSINESS_ANALYST",
+    "BI_DEVELOPER",
+    "DATA_ENGINEER",
+    "AI_ENGINEER",
+    "DATA_SCIENTIST",
+    "PROJECT_MANAGER",
+    "CONSULTANT"
+  ],
+  "domains": [
+    "INSURANCE",
+    "RETAIL",
+    "BANKING",
+    "ASSET_MANAGEMENT",
+    "GAMING",
+    "OTHER_APPROVED"
+  ],
+  "competencies": [
+    "DELIVERY_OWNERSHIP",
+    "TEAM_LEADERSHIP",
+    "STAKEHOLDER_MANAGEMENT"
+  ],
+  "evidence_types": [
+    "SKILL",
+    "DOMAIN",
+    "TEAM_LEADERSHIP",
+    "DELIVERY_OWNERSHIP",
+    "STAKEHOLDER",
+    "OUTCOME"
+  ],
+  "aliases": {
+    "SQL": [
+      "SQL",
+      "T-SQL",
+      "SQL development"
+    ],
+    "FABRIC_SETUP": [
+      "Microsoft Fabric setup",
+      "Fabric workspace configuration",
+      "Fabric capacity setup"
+    ],
+    "FABRIC_GENERAL": [
+      "Microsoft Fabric familiarity",
+      "general Fabric"
+    ],
+    "GENAI_KNOWLEDGE": [
+      "GenAI knowledge",
+      "generative AI knowledge"
+    ],
+    "LLM_APP_DELIVERY": [
+      "LLM application development",
+      "LLM-based application delivery"
+    ],
+    "PYTHON": [
+      "Python development"
+    ],
+    "POWER_BI": [
+      "Power BI"
+    ],
+    "DATA_MODELING": [
+      "Data modelling",
+      "Data modeling",
+      "dimensional modeling"
+    ],
+    "RAG": [
+      "Retrieval augmented generation",
+      "agentic RAG"
+    ]
+  }
+}

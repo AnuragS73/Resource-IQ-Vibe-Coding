@@ -1,0 +1,62 @@
+[
+  {
+    "employee_id": "EMP001",
+    "query": "SQL delivery",
+    "dataset_version": "RESOURCEIQ-V1-SYN-001",
+    "source_ref": "PROJECT:P001/EVIDENCE:E001"
+  },
+  {
+    "employee_id": "EMP002",
+    "query": "Fabric setup ownership",
+    "dataset_version": "RESOURCEIQ-V1-SYN-001",
+    "source_ref": "PROJECT:P001/EVIDENCE:E002"
+  },
+  {
+    "employee_id": "EMP001",
+    "query": "GenAI training",
+    "dataset_version": "RESOURCEIQ-V1-SYN-001",
+    "source_ref": "PROJECT:P001/EVIDENCE:E003"
+  },
+  {
+    "employee_id": "EMP002",
+    "query": "LLM app ownership",
+    "dataset_version": "RESOURCEIQ-V1-SYN-001",
+    "source_ref": "PROJECT:P001/EVIDENCE:E004"
+  },
+  {
+    "employee_id": "EMP001",
+    "query": "Insurance responsibility",
+    "dataset_version": "RESOURCEIQ-V1-SYN-001",
+    "source_ref": "PROJECT:P001/EVIDENCE:E008"
+  },
+  {
+    "employee_id": "EMP003",
+    "query": "Insurance applied contribution",
+    "dataset_version": "RESOURCEIQ-V1-SYN-001",
+    "source_ref": "PROJECT:P002/EVIDENCE:E007"
+  },
+  {
+    "employee_id": "EMP003",
+    "query": "Team leadership",
+    "dataset_version": "RESOURCEIQ-V1-SYN-001",
+    "source_ref": "PROJECT:P001/EVIDENCE:E009"
+  },
+  {
+    "employee_id": "EMP003",
+    "query": "Stakeholder alignment",
+    "dataset_version": "RESOURCEIQ-V1-SYN-001",
+    "source_ref": "PROJECT:P001/EVIDENCE:E010"
+  },
+  {
+    "employee_id": "EMP006",
+    "query": "Delivery ownership",
+    "dataset_version": "RESOURCEIQ-V1-SYN-001",
+    "source_ref": "PROJECT:P001/EVIDENCE:E008"
+  },
+  {
+    "employee_id": "EMP011",
+    "query": "Explicit SQL absence",
+    "dataset_version": "RESOURCEIQ-V1-SYN-001",
+    "source_ref": "PROJECT:P001/EVIDENCE:E001"
+  }
+]

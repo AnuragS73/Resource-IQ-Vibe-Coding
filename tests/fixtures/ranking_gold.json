@@ -1,0 +1,59 @@
+{
+  "source": "06_Data_Specification.md section 4 (reference scores, not future application outputs)",
+  "scores": {
+    "default": {
+      "EMP003": "93.75",
+      "EMP002": "90.00",
+      "EMP001": "81.67",
+      "EMP006": "64.58",
+      "EMP007": "64.58",
+      "EMP008": "59.58",
+      "EMP004": null,
+      "EMP005": null
+    },
+    "insurance": {
+      "EMP003": "87.50",
+      "EMP001": "86.67",
+      "EMP002": "70.00"
+    },
+    "technical": {
+      "EMP003": "89.17",
+      "EMP002": "83.33",
+      "EMP001": "80.00"
+    }
+  },
+  "S01_order": [
+    "EMP003",
+    "EMP002",
+    "EMP001"
+  ],
+  "S02_order": [
+    "EMP003",
+    "EMP001",
+    "EMP002"
+  ],
+  "S03_order": [
+    "EMP003",
+    "EMP002",
+    "EMP001"
+  ],
+  "S04_tie": [
+    "EMP006",
+    "EMP007"
+  ],
+  "S05": {
+    "scope": [
+      "EMP008"
+    ],
+    "domain": "INSURANCE",
+    "weights": [
+      40,
+      0,
+      30,
+      15,
+      15
+    ],
+    "score": "63.33",
+    "positive_insurance_weight_score": null
+  }
+}

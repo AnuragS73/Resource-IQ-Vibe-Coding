@@ -1,0 +1,574 @@
+﻿employee_id,project_id,evidence_id,evidence_type,statement
+EMP001,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP001,P001,E002,SKILL,"Configured Microsoft Fabric workspaces, Lakehouses and data pipelines."
+EMP001,P001,E003,SKILL,Completed training in generative AI concepts and evaluation.
+EMP001,P001,E004,SKILL,"Owned end-to-end LLM application design, delivery, validation and handover."
+EMP001,P001,E005,SKILL,Completed dimensional modeling training.
+EMP001,P001,E006,SKILL,Owned Power BI semantic model and reporting delivery.
+EMP001,P001,E007,SKILL,Owned reusable Python pipeline design and validation.
+EMP001,P001,E008,DOMAIN,"Owned domain-specific requirements, decisions and deliverable validation for health claims analytics."
+EMP001,P001,E009,DELIVERY_OWNERSHIP,"Led end-to-end project delivery, scope, dependencies and workstream handover."
+EMP001,P001,E010,TEAM_LEADERSHIP,Coordinated task allocation and dependencies for the delivery team.
+EMP001,P001,E011,STAKEHOLDER,Owned stakeholder communications and requirements coordination.
+EMP001,P001,E012,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP001,P002,E013,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP002,P001,E001,SKILL,"Owned advanced SQL query design, optimization and validation."
+EMP002,P001,E002,SKILL,"Owned Fabric workspace, capacity and Lakehouse configuration and operational handover."
+EMP002,P001,E003,SKILL,"Owned generative AI design decisions, evaluation and quality review."
+EMP002,P001,E004,SKILL,"Owned end-to-end LLM application design, delivery, validation and handover."
+EMP002,P001,E005,SKILL,Owned reusable Python pipeline design and validation.
+EMP002,P001,E006,DOMAIN,"Owned domain-specific requirements, decisions and deliverable validation for retail inventory analytics."
+EMP002,P001,E008,DELIVERY_OWNERSHIP,"Led end-to-end project delivery, scope, dependencies and workstream handover."
+EMP002,P001,E009,TEAM_LEADERSHIP,Coordinated task allocation and dependencies for the delivery team.
+EMP002,P001,E010,STAKEHOLDER,Owned stakeholder communications and requirements coordination.
+EMP002,P001,E011,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP002,P002,E007,DOMAIN,Participated in domain walkthroughs on health claims analytics.
+EMP002,P003,E012,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP003,P001,E001,SKILL,"Owned advanced SQL query design, optimization and validation."
+EMP003,P001,E002,SKILL,"Configured Microsoft Fabric workspaces, Lakehouses and data pipelines."
+EMP003,P001,E003,SKILL,Applied generative AI concepts to prompt and output evaluation.
+EMP003,P001,E004,SKILL,Built and delivered an LLM-based application with documented evaluation.
+EMP003,P001,E005,SKILL,Completed Power BI report training.
+EMP003,P001,E006,DOMAIN,"Owned domain-specific requirements, decisions and deliverable validation for retail inventory analytics."
+EMP003,P001,E008,DELIVERY_OWNERSHIP,"Led end-to-end project delivery, scope, dependencies and workstream handover."
+EMP003,P001,E009,TEAM_LEADERSHIP,"Led team delivery, work allocation, dependencies and cross-functional coordination."
+EMP003,P001,E010,STAKEHOLDER,"Led stakeholder alignment, scope trade-offs and escalation resolution."
+EMP003,P001,E011,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP003,P002,E007,DOMAIN,Applied domain rules and validated requirements for health claims analytics.
+EMP003,P003,E012,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP004,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP004,P001,E002,SKILL,"Configured Microsoft Fabric workspaces, Lakehouses and data pipelines."
+EMP004,P001,E003,SKILL,Completed training in generative AI concepts and evaluation.
+EMP004,P001,E004,SKILL,Built and delivered an LLM-based application with documented evaluation.
+EMP004,P001,E005,SKILL,Built and validated dimensional models.
+EMP004,P001,E006,SKILL,Owned reusable Python pipeline design and validation.
+EMP004,P001,E007,DOMAIN,Applied domain rules and validated requirements for health claims analytics.
+EMP004,P001,E008,TEAM_LEADERSHIP,Coordinated task allocation and dependencies for the delivery team.
+EMP004,P001,E009,STAKEHOLDER,Owned stakeholder communications and requirements coordination.
+EMP004,P001,E010,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP004,P002,E011,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP005,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP005,P001,E002,SKILL,"Configured Microsoft Fabric workspaces, Lakehouses and data pipelines."
+EMP005,P001,E003,SKILL,Completed training in generative AI concepts and evaluation.
+EMP005,P001,E004,SKILL,Built and delivered an LLM-based application with documented evaluation.
+EMP005,P001,E005,SKILL,Owned dimensional modeling design and reconciliation.
+EMP005,P001,E006,DOMAIN,Applied domain rules and validated requirements for health claims analytics.
+EMP005,P001,E007,DELIVERY_OWNERSHIP,Contributed assigned tasks under another delivery owner.
+EMP005,P001,E008,TEAM_LEADERSHIP,Coordinated task allocation and dependencies for the delivery team.
+EMP005,P001,E009,STAKEHOLDER,Owned stakeholder communications and requirements coordination.
+EMP005,P001,E010,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP005,P002,E011,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP006,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP006,P001,E002,SKILL,"Configured Microsoft Fabric workspaces, Lakehouses and data pipelines."
+EMP006,P001,E003,SKILL,Completed training in generative AI concepts and evaluation.
+EMP006,P001,E004,SKILL,Built and delivered an LLM-based application with documented evaluation.
+EMP006,P001,E005,SKILL,Completed retrieval-augmented generation training.
+EMP006,P001,E006,SKILL,Owned reusable Python pipeline design and validation.
+EMP006,P001,E007,DOMAIN,Applied domain rules and validated requirements for health claims analytics.
+EMP006,P001,E008,DELIVERY_OWNERSHIP,Owned planning and execution of a defined deliverable.
+EMP006,P001,E009,TEAM_LEADERSHIP,Coordinated task allocation and dependencies for the delivery team.
+EMP006,P001,E010,STAKEHOLDER,Owned stakeholder communications and requirements coordination.
+EMP006,P001,E011,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP006,P002,E012,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP007,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP007,P001,E002,SKILL,"Configured Microsoft Fabric workspaces, Lakehouses and data pipelines."
+EMP007,P001,E003,SKILL,Completed training in generative AI concepts and evaluation.
+EMP007,P001,E004,SKILL,Built and delivered an LLM-based application with documented evaluation.
+EMP007,P001,E005,SKILL,Completed dimensional modeling training.
+EMP007,P001,E006,DOMAIN,Applied domain rules and validated requirements for health claims analytics.
+EMP007,P001,E007,DELIVERY_OWNERSHIP,Owned planning and execution of a defined deliverable.
+EMP007,P001,E008,TEAM_LEADERSHIP,Coordinated task allocation and dependencies for the delivery team.
+EMP007,P001,E009,STAKEHOLDER,Owned stakeholder communications and requirements coordination.
+EMP007,P001,E010,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP007,P002,E011,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP008,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP008,P001,E002,SKILL,"Configured Microsoft Fabric workspaces, Lakehouses and data pipelines."
+EMP008,P001,E003,SKILL,Completed training in generative AI concepts and evaluation.
+EMP008,P001,E004,SKILL,Built and delivered an LLM-based application with documented evaluation.
+EMP008,P001,E005,SKILL,Owned reusable Python pipeline design and validation.
+EMP008,P001,E006,SKILL,Developed and reconciled Power BI reports.
+EMP008,P001,E007,SKILL,Completed dimensional modeling training.
+EMP008,P001,E008,DOMAIN,Participated in domain walkthroughs on retail inventory analytics.
+EMP008,P001,E009,DELIVERY_OWNERSHIP,Owned planning and execution of a defined deliverable.
+EMP008,P001,E010,TEAM_LEADERSHIP,Coordinated task allocation and dependencies for the delivery team.
+EMP008,P001,E011,STAKEHOLDER,Owned stakeholder communications and requirements coordination.
+EMP008,P001,E012,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP008,P002,E013,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP009,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP009,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP009,P001,E003,SKILL,Built and delivered an LLM-based application with documented evaluation.
+EMP009,P001,E004,SKILL,Used an existing Fabric workspace for analytics; no workspace setup responsibility is recorded.
+EMP009,P001,E005,SKILL,Built and validated dimensional models.
+EMP009,P001,E006,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP009,P002,E007,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP010,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP010,P001,E002,SKILL,"Configured Microsoft Fabric workspaces, Lakehouses and data pipelines."
+EMP010,P001,E003,SKILL,Applied generative AI concepts to prompt and output evaluation.
+EMP010,P001,E004,SKILL,Completed LLM concepts training; no LLM application delivery is documented.
+EMP010,P001,E005,SKILL,Completed retrieval-augmented generation training.
+EMP010,P001,E006,SKILL,Completed Python exercises.
+EMP010,P001,E007,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP010,P002,E008,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP011,P001,E001,SKILL,Documented project history explicitly confirms no SQL development experience; another contributor performed all SQL work.
+EMP011,P001,E002,SKILL,"Configured Microsoft Fabric workspaces, Lakehouses and data pipelines."
+EMP011,P001,E003,SKILL,Applied generative AI concepts to prompt and output evaluation.
+EMP011,P001,E004,SKILL,Built and delivered an LLM-based application with documented evaluation.
+EMP011,P001,E005,SKILL,Built and validated dimensional models.
+EMP011,P001,E006,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP011,P002,E007,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP012,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP012,P001,E002,SKILL,"Configured Microsoft Fabric workspaces, Lakehouses and data pipelines."
+EMP012,P001,E003,SKILL,Built and delivered an LLM-based application with documented evaluation.
+EMP012,P001,E004,SKILL,Owned Power BI semantic model and reporting delivery.
+EMP012,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP012,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP013,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP013,P001,E002,SKILL,Applied generative AI concepts to prompt and output evaluation.
+EMP013,P001,E003,SKILL,Built and delivered an LLM-based application with documented evaluation.
+EMP013,P001,E004,SKILL,Implemented retrieval and source grounding in a RAG prototype.
+EMP013,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP013,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP014,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP014,P001,E002,SKILL,Completed Microsoft Fabric workspace configuration training; no applied setup is documented.
+EMP014,P001,E003,SKILL,Applied generative AI concepts to prompt and output evaluation.
+EMP014,P001,E004,SKILL,Built and delivered an LLM-based application with documented evaluation.
+EMP014,P001,E005,SKILL,Completed retrieval-augmented generation training.
+EMP014,P001,E006,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP014,P002,E007,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP015,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP015,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP015,P001,E003,SKILL,Built and validated dimensional models.
+EMP015,P001,E004,SKILL,Completed Python exercises.
+EMP015,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP015,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP016,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP016,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP016,P001,E003,SKILL,Owned retrieval architecture and evidence-grounding evaluation.
+EMP016,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP016,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP017,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP017,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP017,P001,E003,SKILL,Completed Power BI report training.
+EMP017,P001,E004,SKILL,Built and validated dimensional models.
+EMP017,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP017,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP018,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP018,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP018,P001,E003,SKILL,Completed Power BI report training.
+EMP018,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP018,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP019,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP019,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP019,P001,E003,SKILL,Completed Power BI report training.
+EMP019,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP019,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP020,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP020,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP020,P001,E003,SKILL,Built and validated dimensional models.
+EMP020,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP021,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP021,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP021,P001,E003,SKILL,Developed and reconciled Power BI reports.
+EMP021,P001,E004,SKILL,Completed dimensional modeling training.
+EMP021,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP022,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP022,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP022,P001,E003,SKILL,Completed Python exercises.
+EMP022,P001,E004,SKILL,Completed dimensional modeling training.
+EMP022,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP022,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP023,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP023,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP023,P001,E003,SKILL,Completed retrieval-augmented generation training.
+EMP023,P001,E004,SKILL,Completed Python exercises.
+EMP023,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP023,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP024,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP024,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP024,P001,E003,SKILL,Completed Python exercises.
+EMP024,P001,E004,SKILL,Completed dimensional modeling training.
+EMP024,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP024,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP025,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP025,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP025,P001,E003,SKILL,Developed and reconciled Power BI reports.
+EMP025,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP025,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP026,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP026,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP026,P001,E003,SKILL,Built and validated dimensional models.
+EMP026,P001,E004,SKILL,Owned Power BI semantic model and reporting delivery.
+EMP026,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP026,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP027,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP027,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP027,P001,E003,SKILL,Owned Power BI semantic model and reporting delivery.
+EMP027,P001,E004,SKILL,Completed dimensional modeling training.
+EMP027,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP027,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP028,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP028,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP028,P001,E003,SKILL,Developed Python data-processing scripts.
+EMP028,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP029,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP029,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP029,P001,E003,SKILL,Completed Power BI report training.
+EMP029,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP029,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP030,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP030,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP030,P001,E003,SKILL,Completed Power BI report training.
+EMP030,P001,E004,SKILL,Completed Python exercises.
+EMP030,P001,E005,SKILL,Completed dimensional modeling training.
+EMP030,P001,E006,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP031,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP031,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP031,P001,E003,SKILL,Owned dimensional modeling design and reconciliation.
+EMP031,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP032,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP032,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP032,P001,E003,SKILL,Owned dimensional modeling design and reconciliation.
+EMP032,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP032,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP033,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP033,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP033,P001,E003,SKILL,Built and validated dimensional models.
+EMP033,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP034,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP034,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP034,P001,E003,SKILL,Completed dimensional modeling training.
+EMP034,P001,E004,SKILL,Developed and reconciled Power BI reports.
+EMP034,P001,E005,SKILL,Completed Python exercises.
+EMP034,P001,E006,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP035,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP035,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP035,P001,E003,SKILL,Built and validated dimensional models.
+EMP035,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP036,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP036,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP036,P001,E003,SKILL,Completed dimensional modeling training.
+EMP036,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP037,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP037,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP037,P001,E003,SKILL,Completed Power BI report training.
+EMP037,P001,E004,SKILL,Completed dimensional modeling training.
+EMP037,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP037,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP038,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP038,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP038,P001,E003,SKILL,Completed Power BI report training.
+EMP038,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP039,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP039,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP039,P001,E003,SKILL,Completed Python exercises.
+EMP039,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP039,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP040,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP040,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP040,P001,E003,SKILL,Completed dimensional modeling training.
+EMP040,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP040,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP041,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP041,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP041,P001,E003,SKILL,Completed Power BI report training.
+EMP041,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP041,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP042,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP042,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP042,P001,E003,SKILL,Completed Power BI report training.
+EMP042,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP042,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP043,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP043,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP043,P001,E003,SKILL,Completed Python exercises.
+EMP043,P001,E004,SKILL,Completed dimensional modeling training.
+EMP043,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP043,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP044,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP044,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP044,P001,E003,SKILL,Completed Python exercises.
+EMP044,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP044,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP045,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP045,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP045,P001,E003,SKILL,Owned dimensional modeling design and reconciliation.
+EMP045,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP045,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP046,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP046,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP046,P001,E003,SKILL,Owned reusable Python pipeline design and validation.
+EMP046,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP046,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP047,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP047,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP047,P001,E003,SKILL,Developed Python data-processing scripts.
+EMP047,P001,E004,SKILL,Built and validated dimensional models.
+EMP047,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP048,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP048,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP048,P001,E003,SKILL,Completed dimensional modeling training.
+EMP048,P001,E004,SKILL,Completed Python exercises.
+EMP048,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP048,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP049,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP049,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP049,P001,E003,SKILL,Completed dimensional modeling training.
+EMP049,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP049,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP050,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP050,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP050,P001,E003,SKILL,Completed Python exercises.
+EMP050,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP050,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP051,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP051,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP051,P001,E003,SKILL,Implemented retrieval and source grounding in a RAG prototype.
+EMP051,P001,E004,SKILL,Completed Python exercises.
+EMP051,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP051,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP052,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP052,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP052,P001,E003,SKILL,Developed Python data-processing scripts.
+EMP052,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP053,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP053,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP053,P001,E003,SKILL,Implemented retrieval and source grounding in a RAG prototype.
+EMP053,P001,E004,SKILL,Developed Python data-processing scripts.
+EMP053,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP053,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP054,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP054,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP054,P001,E003,SKILL,Completed Power BI report training.
+EMP054,P001,E004,SKILL,Developed Python data-processing scripts.
+EMP054,P001,E005,SKILL,Completed dimensional modeling training.
+EMP054,P001,E006,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP054,P002,E007,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP055,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP055,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP055,P001,E003,SKILL,Completed Python exercises.
+EMP055,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP056,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP056,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP056,P001,E003,SKILL,Completed dimensional modeling training.
+EMP056,P001,E004,SKILL,Developed Python data-processing scripts.
+EMP056,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP056,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP057,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP057,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP057,P001,E003,SKILL,Completed dimensional modeling training.
+EMP057,P001,E004,SKILL,Developed Python data-processing scripts.
+EMP057,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP057,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP058,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP058,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP058,P001,E003,SKILL,Completed Power BI report training.
+EMP058,P001,E004,SKILL,Built and validated dimensional models.
+EMP058,P001,E005,SKILL,Completed Python exercises.
+EMP058,P001,E006,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP059,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP059,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP059,P001,E003,SKILL,Completed dimensional modeling training.
+EMP059,P001,E004,SKILL,Completed Python exercises.
+EMP059,P001,E005,SKILL,Completed Power BI report training.
+EMP059,P001,E006,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP060,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP060,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP060,P001,E003,SKILL,Completed retrieval-augmented generation training.
+EMP060,P001,E004,SKILL,Completed Python exercises.
+EMP060,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP060,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP061,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP061,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP061,P001,E003,SKILL,Developed and reconciled Power BI reports.
+EMP061,P001,E004,SKILL,Owned dimensional modeling design and reconciliation.
+EMP061,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP061,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP062,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP062,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP062,P001,E003,SKILL,Owned dimensional modeling design and reconciliation.
+EMP062,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP062,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP063,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP063,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP063,P001,E003,SKILL,Completed dimensional modeling training.
+EMP063,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP064,P001,E001,SKILL,Built and validated SQL queries for the workstream.
+EMP064,P001,E002,SKILL,Completed training in generative AI concepts and evaluation.
+EMP064,P001,E003,SKILL,Owned Power BI semantic model and reporting delivery.
+EMP064,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP065,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP065,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP065,P001,E003,SKILL,Completed Python exercises.
+EMP065,P001,E004,SKILL,Completed dimensional modeling training.
+EMP065,P001,E005,SKILL,Completed Power BI report training.
+EMP065,P001,E006,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP065,P002,E007,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP066,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP066,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP066,P001,E003,SKILL,Developed Python data-processing scripts.
+EMP066,P001,E004,SKILL,Completed dimensional modeling training.
+EMP066,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP066,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP067,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP067,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP067,P001,E003,SKILL,Developed Python data-processing scripts.
+EMP067,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP067,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP068,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP068,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP068,P001,E003,SKILL,Owned dimensional modeling design and reconciliation.
+EMP068,P001,E004,SKILL,Completed Python exercises.
+EMP068,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP069,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP069,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP069,P001,E003,SKILL,Completed dimensional modeling training.
+EMP069,P001,E004,SKILL,Owned Power BI semantic model and reporting delivery.
+EMP069,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP070,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP070,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP070,P001,E003,SKILL,Completed dimensional modeling training.
+EMP070,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP070,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP071,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP071,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP071,P001,E003,SKILL,Completed retrieval-augmented generation training.
+EMP071,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP071,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP072,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP072,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP072,P001,E003,SKILL,Completed dimensional modeling training.
+EMP072,P001,E004,SKILL,Completed Python exercises.
+EMP072,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP072,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP073,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP073,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP073,P001,E003,SKILL,Owned Power BI semantic model and reporting delivery.
+EMP073,P001,E004,SKILL,Owned dimensional modeling design and reconciliation.
+EMP073,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP073,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP074,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP074,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP074,P001,E003,SKILL,Built and validated dimensional models.
+EMP074,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP074,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP075,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP075,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP075,P001,E003,SKILL,Owned dimensional modeling design and reconciliation.
+EMP075,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP075,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP076,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP076,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP076,P001,E003,SKILL,Built and validated dimensional models.
+EMP076,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP076,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP077,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP077,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP077,P001,E003,SKILL,Completed dimensional modeling training.
+EMP077,P001,E004,SKILL,Completed Power BI report training.
+EMP077,P001,E005,SKILL,Completed Python exercises.
+EMP077,P001,E006,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP077,P002,E007,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP078,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP078,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP078,P001,E003,SKILL,Completed dimensional modeling training.
+EMP078,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP078,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP079,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP079,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP079,P001,E003,SKILL,Developed Python data-processing scripts.
+EMP079,P001,E004,SKILL,Built and validated dimensional models.
+EMP079,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP079,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP080,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP080,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP080,P001,E003,SKILL,Built and validated dimensional models.
+EMP080,P001,E004,SKILL,Completed Power BI report training.
+EMP080,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP080,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP081,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP081,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP081,P001,E003,SKILL,Completed Power BI report training.
+EMP081,P001,E004,SKILL,Completed dimensional modeling training.
+EMP081,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP082,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP082,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP082,P001,E003,SKILL,Completed dimensional modeling training.
+EMP082,P001,E004,SKILL,Completed Python exercises.
+EMP082,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP082,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP083,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP083,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP083,P001,E003,SKILL,Owned reusable Python pipeline design and validation.
+EMP083,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP083,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP084,P001,E001,SKILL,Completed training in generative AI concepts and evaluation.
+EMP084,P001,E002,SKILL,Completed an introduction to Microsoft Fabric.
+EMP084,P001,E003,SKILL,Completed Power BI report training.
+EMP084,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP084,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP085,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP085,P001,E002,SKILL,Completed retrieval-augmented generation training.
+EMP085,P001,E003,SKILL,Completed Python exercises.
+EMP085,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP085,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP086,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP086,P001,E002,SKILL,Completed Python exercises.
+EMP086,P001,E003,SKILL,Completed dimensional modeling training.
+EMP086,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP087,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP087,P001,E002,SKILL,Developed Python data-processing scripts.
+EMP087,P001,E003,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP088,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP088,P001,E002,SKILL,Completed dimensional modeling training.
+EMP088,P001,E003,SKILL,Completed Power BI report training.
+EMP088,P001,E004,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP088,P002,E005,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP089,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP089,P001,E002,SKILL,Developed Python data-processing scripts.
+EMP089,P001,E003,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP089,P002,E004,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP090,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP090,P001,E002,SKILL,Completed dimensional modeling training.
+EMP090,P001,E003,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP091,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP091,P001,E002,SKILL,Completed dimensional modeling training.
+EMP091,P001,E003,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP091,P002,E004,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP092,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP092,P001,E002,SKILL,Completed Python exercises.
+EMP092,P001,E003,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP092,P002,E004,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP093,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP093,P001,E002,SKILL,Developed Python data-processing scripts.
+EMP093,P001,E003,SKILL,Owned Power BI semantic model and reporting delivery.
+EMP093,P001,E004,SKILL,Completed dimensional modeling training.
+EMP093,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP094,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP094,P001,E002,SKILL,Developed and reconciled Power BI reports.
+EMP094,P001,E003,SKILL,Built and validated dimensional models.
+EMP094,P001,E004,SKILL,Developed Python data-processing scripts.
+EMP094,P001,E005,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP094,P002,E006,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP095,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP095,P001,E002,SKILL,Completed dimensional modeling training.
+EMP095,P001,E003,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP095,P002,E004,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP096,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP096,P001,E002,SKILL,Completed dimensional modeling training.
+EMP096,P001,E003,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP096,P002,E004,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP097,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP097,P001,E002,SKILL,Completed Python exercises.
+EMP097,P001,E003,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP098,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP098,P001,E002,SKILL,Owned Power BI semantic model and reporting delivery.
+EMP098,P001,E003,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP098,P002,E004,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP099,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP099,P001,E002,SKILL,Completed retrieval-augmented generation training.
+EMP099,P001,E003,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP099,P002,E004,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.
+EMP100,P001,E001,SKILL,Completed guided SQL query exercises.
+EMP100,P001,E002,SKILL,Developed Python data-processing scripts.
+EMP100,P001,E003,OUTCOME,Prepared a synthetic engagement handover with validation notes.
+EMP100,P002,E004,OUTCOME,Prepared a requirements inventory and source-to-target documentation for the earlier engagement.

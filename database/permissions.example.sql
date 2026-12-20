@@ -1,0 +1,8 @@
+-- EXAMPLE for a DBA, not automatically executed.
+-- Connect to ResourceIQ_DB. Create a dedicated login and mapped DB user through
+-- your authorized local DBA workflow (Windows auth preferred). Replace the
+-- placeholder principal below with your ACTUAL mapped read-only DB user.
+-- Do not give it db_owner, db_datawriter, db_ddladmin or broad server permissions.
+-- GRANT SELECT ON OBJECT::dbo.emp_normalized TO [ResourceIQ_Runtime];
+-- No additional permissions are needed for this view under dbo ownership chaining.
+-- Verify as that mapped principal using scripts/load_employee_data.py --verify-runtime.

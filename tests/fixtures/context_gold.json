@@ -1,0 +1,105 @@
+[
+  {
+    "case": "C01",
+    "pool": [
+      "EMP001",
+      "EMP002",
+      "EMP003",
+      "EMP004",
+      "EMP005",
+      "EMP006",
+      "EMP007",
+      "EMP008"
+    ],
+    "shortlist": [
+      "EMP001",
+      "EMP002",
+      "EMP003",
+      "EMP004",
+      "EMP005",
+      "EMP006",
+      "EMP007",
+      "EMP008"
+    ],
+    "reference": [
+      "EMP001",
+      "EMP002",
+      "EMP003",
+      "EMP004",
+      "EMP005",
+      "EMP006",
+      "EMP007",
+      "EMP008"
+    ]
+  },
+  {
+    "case": "C02",
+    "ranked": [
+      "EMP003",
+      "EMP002",
+      "EMP001"
+    ],
+    "pool_unchanged": true
+  },
+  {
+    "case": "C03",
+    "comparison": [
+      "EMP003",
+      "EMP002",
+      "EMP001"
+    ],
+    "rerank": false
+  },
+  {
+    "case": "C04",
+    "same_comparison_membership": true,
+    "order": [
+      "EMP003",
+      "EMP001",
+      "EMP002"
+    ]
+  },
+  {
+    "case": "C05",
+    "same_comparison_membership": true,
+    "order": [
+      "EMP003",
+      "EMP002",
+      "EMP001"
+    ]
+  },
+  {
+    "case": "C06",
+    "request": "add 2 without selection rule",
+    "clarify": true,
+    "state_change": false
+  },
+  {
+    "case": "C07",
+    "request": "add 2 in ID order",
+    "add": [
+      "EMP004",
+      "EMP005"
+    ],
+    "invalidate_previous_ranking": true
+  },
+  {
+    "case": "C08",
+    "request": "add 2 by PM suitability",
+    "add": [
+      "EMP006",
+      "EMP007"
+    ]
+  },
+  {
+    "case": "C09",
+    "shortlist_reset": "clear candidate-related state, retain history/filters",
+    "rank_them_after_reset": "clarify",
+    "full_reset": "new thread"
+  },
+  {
+    "case": "C10",
+    "failure": "preserve last valid state; deterministic template may publish if only synthesis unavailable",
+    "isolate_sessions": true
+  }
+]

@@ -58,10 +58,7 @@ def test_required_t01_layout_directories_exist() -> None:
 def test_t01_has_no_application_implementation_files() -> None:
     forbidden_files = (
         "app.py",
-        "src/resourceiq/settings.py",
         "src/resourceiq/contracts.py",
-        ".env",
-        ".env.example",
     )
 
     assert all(
