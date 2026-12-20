@@ -8,6 +8,10 @@ class ErrorCode(str, Enum):
     CONFIG_INVALID = "CONFIG_INVALID"
     SQL_CONFIG = "SQL_CONFIG"
     SQL_CONNECTION = "SQL_CONNECTION"
+    SQL_QUERY = "SQL_QUERY"
+    DATASET_INCONSISTENT = "DATASET_INCONSISTENT"
+    FILTER_INVALID = "FILTER_INVALID"
+    FILTER_UNSUPPORTED = "FILTER_UNSUPPORTED"
     GROQ_CONFIG = "GROQ_CONFIG"
     GROQ_CONNECTION = "GROQ_CONNECTION"
     EMBEDDING_ERROR = "EMBEDDING_ERROR"
@@ -25,3 +29,27 @@ class ResourceIQError(Exception):
 
     def __repr__(self) -> str:
         return f"{type(self).__name__}(code={self.code.value}, message={self.message!r})"
+
+
+class RetrievalConfigurationError(ResourceIQError):
+    pass
+
+
+class RetrievalConnectionError(ResourceIQError):
+    pass
+
+
+class RetrievalQueryError(ResourceIQError):
+    pass
+
+
+class DatasetConsistencyError(ResourceIQError):
+    pass
+
+
+class InvalidFilterError(ResourceIQError):
+    pass
+
+
+class UnsupportedFilterError(ResourceIQError):
+    pass
