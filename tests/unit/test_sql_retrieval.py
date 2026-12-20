@@ -160,12 +160,30 @@ def test_engine_refuses_disabled_encryption() -> None:
 
 
 @pytest.mark.unit
+def test_engine_rejects_certificate_exception_for_remote_instance() -> None:
+    with pytest.raises((ValueError, RetrievalConfigurationError)):
+        create_sql_engine(
+            settings(
+                db_server=r"REMOTE-SQL\PRODUCTION",
+                db_trust_server_certificate=True,
+            )
+        )
+
+
+@pytest.mark.unit
 def test_query_timeout_listener_sets_cursor_timeout() -> None:
     cursor = SimpleNamespace(timeout=0)
 
     _query_timeout_listener(9)(None, cursor, "SELECT 1", {}, None, False)
 
     assert cursor.timeout == 9
+
+
+@pytest.mark.unit
+def test_query_timeout_listener_tolerates_pyodbc_cursor_without_timeout() -> None:
+    cursor = Mock(spec=[])
+
+    _query_timeout_listener(9)(None, cursor, "SELECT 1", {}, None, False)
 
 
 @pytest.mark.unit

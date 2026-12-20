@@ -31,7 +31,7 @@ Use a fresh clean virtual environment and resolve current compatible packages to
 | DB_AUTH_MODE | WINDOWS preferred; SQL conditional approved |
 | DB_USER / DB_PASSWORD | only SQL mode, secrets kept local |
 | ODBC_DRIVER_NAME | ODBC Driver 18 for SQL Server preferred |
-| DB_ENCRYPT / DB_TRUST_SERVER_CERTIFICATE | yes / no; valid server certificate |
+| DB_ENCRYPT / DB_TRUST_SERVER_CERTIFICATE | yes / no; valid server certificate, or approved SEC-EX-01 local opt-in |
 | GROQ_API_KEY | actual secret in local .env, do not share |
 | GROQ_MODEL_ID | openai/gpt-oss-120b |
 | HF_EMBEDDING_MODEL_ID | sentence-transformers/all-MiniLM-L6-v2 |

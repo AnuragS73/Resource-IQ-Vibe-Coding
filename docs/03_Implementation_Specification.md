@@ -151,6 +151,7 @@ All tasks start as **NOT STARTED**. The tests and prompts are intended for futur
 
 **Detailed implementation requirements**
 
+- Apply SEC-EX-01 only to the designated local `ANURAGSC-73\SQLEXPRESS01` instance. Preserve encryption and secure defaults outside that opt-in.
 - Inspect the existing repository first; do not overwrite existing work.
 - Use the architecture's src/resourceiq package, config, database, scripts, data/synthetic, tests/unit, tests/integration, tests/end_to_end and docs/evaluation directories.
 - Establish a supported local install/import layout and pytest markers for unit, integration, real_provider, and e2e.

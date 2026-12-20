@@ -37,3 +37,19 @@ Actual output is written by `python scripts/check_environment.py`.
 ## Secret Safety
 
 No credentials are stored in committed examples or documentation. `.env` is excluded by Git.
+
+## SEC-EX-01 local SQL certificate exception
+
+For this local synthetic-data-only development instance, the existing
+`DB_TRUST_SERVER_CERTIFICATE` setting may be explicitly set to `yes` when:
+
+- `DB_SERVER` is `ANURAGSC-73\SQLEXPRESS01`
+- `DB_NAME` is `ResourceIQ_DB`
+- `DB_SCHEMA` is `dbo`
+- `DB_ENCRYPT=yes`
+
+The tracked default remains `DB_TRUST_SERVER_CERTIFICATE=no`. The settings and
+SQL engine reject the exception for other servers, disabled encryption or
+database/schema mismatches. This opt-in accepts the SQL Server chain risk for
+the designated local instance only; it must be restored to `no` when certificate
+validation is available or outside local development.

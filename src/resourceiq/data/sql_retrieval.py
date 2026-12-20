@@ -29,6 +29,7 @@ from resourceiq.errors import (
     UnsupportedFilterError,
 )
 from resourceiq.settings import REPOSITORY_ROOT, ResourceIQSettings
+from resourceiq.settings import LOCAL_DEVELOPMENT_SQL_SERVER
 
 logger = logging.getLogger(__name__)
 
@@ -182,7 +183,8 @@ def _safe_sqlstate(error: SQLAlchemyError) -> str | None:
 
 def _query_timeout_listener(timeout_seconds: int):
     def set_cursor_timeout(_connection, cursor, _statement, _parameters, _context, _executemany):
-        cursor.timeout = timeout_seconds
+        if hasattr(cursor, "timeout"):
+            cursor.timeout = timeout_seconds
 
     return set_cursor_timeout
 
@@ -201,6 +203,13 @@ def create_sql_engine(settings: ResourceIQSettings) -> Engine:
         raise RetrievalConfigurationError(
             ErrorCode.SQL_CONFIG, "SQL encryption must remain enabled for retrieval."
         )
+    if settings.db_trust_server_certificate:
+        if settings.db_server.casefold() != LOCAL_DEVELOPMENT_SQL_SERVER.casefold():
+            raise RetrievalConfigurationError(
+                ErrorCode.SQL_CONFIG,
+                "The local certificate exception is restricted to the approved "
+                "ANURAGSC-73\\SQLEXPRESS01 instance.",
+            )
 
     options = [
         f"DRIVER={_odbc_value(settings.odbc_driver_name)}",

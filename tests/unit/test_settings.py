@@ -101,6 +101,32 @@ def test_certificate_trust_requires_encryption(monkeypatch: pytest.MonkeyPatch) 
 
 
 @pytest.mark.unit
+def test_certificate_trust_is_restricted_to_approved_local_instance(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setenv("DB_SERVER", r"REMOTE-SQL\PRODUCTION")
+    monkeypatch.setenv("DB_ENCRYPT", "true")
+    monkeypatch.setenv("DB_TRUST_SERVER_CERTIFICATE", "true")
+
+    with pytest.raises(ValidationError):
+        ResourceIQSettings(_env_file=None)
+
+
+@pytest.mark.unit
+def test_certificate_trust_accepts_approved_local_instance(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setenv("DB_SERVER", r"ANURAGSC-73\SQLEXPRESS01")
+    monkeypatch.setenv("DB_ENCRYPT", "true")
+    monkeypatch.setenv("DB_TRUST_SERVER_CERTIFICATE", "true")
+
+    settings = ResourceIQSettings(_env_file=None)
+
+    assert settings.db_encrypt is True
+    assert settings.db_trust_server_certificate is True
+
+
+@pytest.mark.unit
 def test_log_level_is_allowlisted(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setenv("LOG_LEVEL", "TRACE")
 

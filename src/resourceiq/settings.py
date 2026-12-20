@@ -8,6 +8,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
+LOCAL_DEVELOPMENT_SQL_SERVER = r"ANURAGSC-73\SQLEXPRESS01"
 
 
 class DatabaseSettings(BaseModel):
@@ -90,8 +91,14 @@ class ResourceIQSettings(BaseSettings):
             or self.db_password is None
         ):
             raise ValueError("SQL authentication requires DB_SERVER, DB_USER and DB_PASSWORD")
-        if self.db_trust_server_certificate and not self.db_encrypt:
-            raise ValueError("certificate trust requires encrypted SQL connections")
+        if self.db_trust_server_certificate:
+            if not self.db_encrypt:
+                raise ValueError("certificate trust requires encrypted SQL connections")
+            if self.db_server.casefold() != LOCAL_DEVELOPMENT_SQL_SERVER.casefold():
+                raise ValueError(
+                    "DB_TRUST_SERVER_CERTIFICATE=true is restricted to the approved "
+                    "local ANURAGSC-73\\SQLEXPRESS01 development instance"
+                )
         if self.langsmith_tracing:
             raise ValueError("LANGSMITH_TRACING must be false for V1")
         return self

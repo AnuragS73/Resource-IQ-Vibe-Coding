@@ -13,10 +13,16 @@ The service uses the existing `ResourceIQSettings` database settings:
 - `ODBC_DRIVER_NAME`, `DB_ENCRYPT`, `DB_TRUST_SERVER_CERTIFICATE`
 - `SQL_TIMEOUT_SECONDS`
 
-Encryption is required. Certificate trust remains disabled by default; do not
-enable `DB_TRUST_SERVER_CERTIFICATE` to bypass certificate validation. Configure
-a trusted SQL Server certificate for the runtime environment. Keep credentials
-in the local `.env` file and do not include them in logs or source control.
+Encryption is required. Certificate trust remains disabled by default.
+SEC-EX-01 permits `DB_TRUST_SERVER_CERTIFICATE=yes` only for the explicitly
+approved local development instance `ANURAGSC-73\SQLEXPRESS01` and only in the
+synthetic-data local environment. The settings validator rejects that opt-in
+for every other server and rejects it when encryption is disabled. Never add
+a remote, shared or production server to the local exception.
+
+When a trusted server certificate is available, restore
+`DB_TRUST_SERVER_CERTIFICATE=no`. Keep credentials in the local `.env` file
+and do not include them in logs or source control.
 
 Use a dedicated runtime identity that has `SELECT` permission on
 `dbo.emp_normalized` and no write permission. The loader identity is not evidence
