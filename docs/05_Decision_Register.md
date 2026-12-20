@@ -38,7 +38,7 @@
 | AD-09 | Target Python 3.12 64-bit clean venv; resolve/test exact direct and transitive packages on Windows, then lock versions. | PENDING T02 execution |
 | AD-10 | Target dedicated ResourceIQ_DB, dbo, Windows integrated authentication where supported, Microsoft ODBC Driver 18 preferred, validated encryption and distinct loader/read identities. Actual SQL Server/instance, rights and TLS unverified; no real DB access authorized. | PENDING T02/T06 |
 | AD-11 | Target existing Groq API with openai/gpt-oss-120b, structured output without streaming or provider tool calls; verify entitlement, key presence, quota, response schema in T02. | PENDING live probe |
-| AD-12 | sentence-transformers/all-MiniLM-L6-v2 local CPU, expected 384 dimensions, cosine normalization, max 256 word pieces, 150–220 including identifiers and specials, local Chroma data/chroma. Record immutable model revision and verify. | PENDING install/probe |
+| AD-12 | sentence-transformers/all-MiniLM-L6-v2 local CPU, expected 384 dimensions, cosine normalization, max 256 word pieces, 150–220 including identifiers and specials, local Chroma data/chroma. Record immutable model revision and verify. | VERIFIED for the approved local model/Chroma path during T09; see `document-builder.md`. Other T02 checks remain open. |
 | AD-13 | Fixture seed 20261220, profile anchors, cohort IDs, filter and score gold plan in 06_Data_Specification.md. | CLOSED plan; T05 must generate, independently validate and freeze actual fixture/hash |
 | AD-14 | V1 business and technical planning baseline updated under delegation. Preserve historical revision; no live checks or code represented as complete. | CLOSED planning |
 

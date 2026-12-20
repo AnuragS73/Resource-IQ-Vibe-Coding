@@ -1,7 +1,7 @@
 # ResourceIQ AI — Environment and Compatibility Verification (T02 handoff)
-**Date:** 20 December 2026 | **Status:** Planned, actual Windows/SQL/Groq checks NOT RUN.
+**Date:** 20 December 2026 | **Status:** Partial verification. Local AD-12 model and Chroma checks passed during T09; other T02 probes remain NOT RUN.
 
-The available assistant execution environment is Linux, not the owner's Windows computer. This document fixes the intended stack and safe verification method. Public documentation supports feature-level choices but does not establish installed-version compatibility, local connection permission, API entitlement or actual latency.
+This initial T02 handoff was prepared in a Linux assistant environment. T09's local model and Chroma validation was later executed in this Windows workspace; the remaining T02 probes are still open. Public documentation supports feature-level choices but does not establish installed-version compatibility, local connection permission, API entitlement or actual latency.
 
 ## Target configuration
 
@@ -66,12 +66,12 @@ API key presence is a boolean only (do not print its value); SQL credentials and
 | E03 | Dedicated synthetic SQL database authorized; engine/features/compatibility >=130; TLS connection and parameterized JSON read works | NOT RUN |
 | E04 | Authorized read-only runtime and separate loader access planned/verified when table created in T06; no broad DML rights | NOT RUN |
 | E05 | Groq model authorized and configured; actual strict schema response passes within quota | NOT RUN |
-| E06 | Embedding download/cache and dimension/tokenizer observed; immutable revision recorded; 384 expected, normalization verified | NOT RUN |
-| E07 | Chroma temporary collection exact ID filter, cosine, persist/reopen works with embedding | NOT RUN |
+| E06 | Embedding download/cache and dimension/tokenizer observed; immutable revision recorded; 384 expected, normalization verified | PASS for local cached model: revision `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`, Apache-2.0, CPU, 384 dimensions, 256-token model limit, finite unit-normalized vectors; no download performed |
+| E07 | Chroma temporary collection exact ID filter, cosine, persist/reopen works with embedding | PASS: temporary cosine/filter/reopen probe passed; persistent index reopened and reconciled with 100 employees and 1,551 chunks |
 | E08 | LangGraph graph compiles and isolated thread context smoke; Streamlit import/rerun smoke | NOT RUN |
 | E09 | .env ignored, only placeholder .env.example, no secret output, external tracing off | NOT RUN |
 
-If missing Python/driver/SQL instance/key, document exact blocker and ask owner to authorize remediation. Test DB setup at T06 must remain separately authorized; T02 may use safe disposable probes only.
+These E06/E07 results are local T09 verification, not evidence that the remaining T02 checks passed. If missing Python/driver/SQL instance/key, document exact blocker and ask owner to authorize remediation. Test DB setup at T06 must remain separately authorized; T02 may use safe disposable probes only.
 
 ## Public documentation consulted
 - Groq official model and structured output docs: https://console.groq.com/docs/model/openai/gpt-oss-120b and https://console.groq.com/docs/structured-outputs — model supports schema responses; structured outputs are nonstreaming and cannot simultaneously use provider tools. Verify actual account.

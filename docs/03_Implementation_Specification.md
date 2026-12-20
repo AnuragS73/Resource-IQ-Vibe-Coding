@@ -522,13 +522,14 @@ Implement only T07 — Implement read-only SQL connectivity and exact structured
 
 - **Task ID:** T08
 - **Task name:** Build deterministic SQL-derived LangChain documents and chunks
-- **Status:** READY FOR IMPLEMENTATION by project-owner direction on 20 December 2026; not started in this closure.
+- **Status:** ACCEPTED for the T09 dependency after the authorized focused and full offline checks passed.
 - **Objective:** Transform the source snapshot into traceable professional evidence documents.
 - **Related PRD requirement IDs:** FR-006, FR-021, FR-022, FR-028, NFR-003, NFR-005, NFR-006
 - **Dependencies:** T05, T07; AD-08 (refresh), AD-12 (tokenizer and max tokens).
 - **Files to create or modify:**
   - `src/resourceiq/data/document_builder.py`
   - `tests/unit/test_document_builder.py`
+  - `docs/document-builder.md`
 
 **Detailed implementation requirements**
 
@@ -543,12 +544,20 @@ Implement only T07 — Implement read-only SQL connectivity and exact structured
 
 **Acceptance criteria**
 
-- [ ] All 100 employees covered.
-- [ ] stable IDs/hashes across runs.
-- [ ] every evidence locator resolves to correct row.
-- [ ] no cross-employee chunk.
-- [ ] token bound met.
-- [ ] unknown input never manufactured.
+- [x] All 100 employees covered.
+- [x] Stable IDs/hashes across runs.
+- [x] Every evidence locator resolves to the correct employee/source row.
+- [x] No cross-employee chunk.
+- [x] Token bound met, including special tokens.
+- [x] Unknown input is never manufactured.
+
+**Verification record:** The focused T08 suite passed (10 tests); the current
+offline unit suite passed (92 tests); and `pip check` found no broken
+requirements. The approved snapshot produced 277 source documents and 1,551
+chunks, covering 100 employee IDs with no duplicate chunk IDs. Measured chunk
+lengths were 71-119 tokens, including identifiers and special tokens. The
+authorized T09 prompt conditionally accepted T08 after these checks passed.
+See [`document-builder.md`](document-builder.md) for the full execution record.
 
 **Testing instructions**
 
@@ -574,6 +583,7 @@ Implement only T08 — Build deterministic SQL-derived LangChain documents and c
 
 - **Task ID:** T09
 - **Task name:** Implement local embeddings and reconciled Chroma index build
+- **Status:** IMPLEMENTED; local acceptance checks passed; awaiting project-owner acceptance. T10 has not started.
 - **Objective:** Build the derived persistent index offline using the selected embedding model and versioned activation.
 - **Related PRD requirement IDs:** FR-006, FR-026, FR-028, NFR-003, NFR-005, NFR-012
 - **Dependencies:** T02, T07, T08; AD-08, AD-12 resolved, approved model revision/license and local directory.
@@ -597,10 +607,20 @@ Implement only T08 — Build deterministic SQL-derived LangChain documents and c
 
 **Acceptance criteria**
 
-- [ ] All 100 IDs present (chunk count not necessarily 100), dimensions/model/hash/version agree, no extras, reopen works.
-- [ ] bad or incomplete build not activated.
-- [ ] changed SQL produces stale status.
-- [ ] no secret/API embedding dependency.
+- [x] All 100 IDs present (chunk count not necessarily 100), dimensions/model/hash/version agree, no extras, reopen works.
+- [x] Bad or incomplete build is not activated.
+- [x] Changed source snapshot produces stale status.
+- [x] No secret/API embedding dependency.
+
+**Verification record:** Local CPU model load at the pinned revision passed in
+offline mode; vectors were finite, 384-dimensional and unit-normalized.
+Persistent Chroma reconciliation passed for 100 employees and 1,551 chunks,
+including exact snapshot/row/chunk hashes, cosine configuration and process
+reopen. All 10 approved scoped retrieval probes matched their expected source
+references at k<=5. The active manifest was verified after the build; unit,
+integration, dependency and repository checks are recorded in
+[`document-builder.md`](document-builder.md). No SQL connection, package
+installation, model download, T10 work, commit, or push was performed.
 
 **Testing instructions**
 
@@ -1655,12 +1675,12 @@ The following mapping complements each task's requirement IDs; release threshold
 
 ### A. Before starting the applicable implementation phase
 
-- [x] Planning decisions closed under owner delegation (05_Decision_Register.md); AD-09–AD-12 actual checks remain open.
+- [x] Planning decisions closed under owner delegation (05_Decision_Register.md); local AD-12 model and Chroma checks passed during T09. AD-09–AD-11 and remaining T02 probes remain open.
 - [ ] Local repo path, Git branch policy, Copilot Plan/Agent availability, and three baseline docs verified; no overwritten work.
 - [ ] Python/OS architecture, resolved pins and lock confirmed by clean venv and dependency checks (T02 execution gate).
 - [ ] SQL Server engine/compatibility ≥130, DB/schema, authentication mode, supported ODBC and TLS verified; separate authorized loader and read-only runtime principals arranged.
 - [ ] Groq key/model configured locally and structured-output/quota/timeouts checked; no credentials in Git or prompts.
-- [ ] Local embedding model/revision/license/dimension/tokenizer/metric and Chroma directory/manifest confirmed.
+- [x] Local embedding model/revision/license/dimension/tokenizer/metric and Chroma directory/manifest confirmed for T09.
 - [x] Employee schema, skill/domain taxonomy, exact minima, evidence statuses and capacity deferral adopted; T04 implementation tests remain.
 - [x] PM rubric, exact rational arithmetic, gates, weights and missing/tie policy adopted; actual fixture verification remains T05.
 - [x] Candidate state/precedence, deterministic expansion, reset, persistence and evidence policies adopted.
@@ -1687,7 +1707,7 @@ The following mapping complements each task's requirement IDs; release threshold
 
 | Item | Current status | Next action |
 |---|---|---|
-| PRD and architecture reviewed | Updated planning baseline; business/design decisions adopted | Verify AD-09–AD-12 actual environment and phase gates |
+| PRD and architecture reviewed | Updated planning baseline; business/design decisions adopted | Verify remaining AD-09–AD-11/T02 environment checks and later phase gates |
 | Task backlog, dependency graph and task prompts | Prepared (27 / 8 phases) | Copy specification to docs/; review T01 |
 | Runtime/DB/API/model versions and credentials | Unverified / TBD | Resolve during T02 under owner-approved local setup |
 | Schema, synthetic dataset and gold cases | Not implemented | T04–T06 after applicable approvals |
