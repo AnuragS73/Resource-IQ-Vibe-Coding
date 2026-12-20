@@ -466,6 +466,7 @@ Implement only T06 — Load and reconcile the SQL Server snapshot offline using 
 
 - **Task ID:** T07
 - **Task name:** Implement read-only SQL connectivity and exact structured filtering
+- **Status:** ACCEPTED by project owner on 20 December 2026 following final runtime identity and underlying-table permission validation; see [the T07 verification record](./sql-retrieval.md).
 - **Objective:** Deliver the authoritative SQL Retrieval Tool with safe parameterized queries and exact membership.
 - **Related PRD requirement IDs:** FR-002, FR-005, FR-007, FR-008, FR-018, FR-022, FR-023, FR-025, FR-026, FR-028, FR-029, NFR-003, NFR-004, NFR-008
 - **Dependencies:** T03, T04, T06; compatible SQL/ODBC verified.
@@ -488,10 +489,10 @@ Implement only T06 — Load and reconcile the SQL Server snapshot offline using 
 
 **Acceptance criteria**
 
-- [ ] All 10 reference query ID sets equal approved gold sets.
-- [ ] generic Fabric/unknown/absent excluded from mandatory matches.
-- [ ] stable unique counts, explicit ANY, in-scope hydration, version checks, injection attempts cannot execute SQL.
-- [ ] exceptions typed and sanitized.
+- [x] All 10 reference query ID sets equal approved gold sets.
+- [x] generic Fabric/unknown/absent excluded from mandatory matches.
+- [x] stable unique counts, explicit ANY, in-scope hydration, version checks, injection attempts cannot execute SQL.
+- [x] exceptions typed and sanitized.
 
 **Testing instructions**
 
@@ -521,6 +522,7 @@ Implement only T07 — Implement read-only SQL connectivity and exact structured
 
 - **Task ID:** T08
 - **Task name:** Build deterministic SQL-derived LangChain documents and chunks
+- **Status:** READY FOR IMPLEMENTATION by project-owner direction on 20 December 2026; not started in this closure.
 - **Objective:** Transform the source snapshot into traceable professional evidence documents.
 - **Related PRD requirement IDs:** FR-006, FR-021, FR-022, FR-028, NFR-003, NFR-005, NFR-006
 - **Dependencies:** T05, T07; AD-08 (refresh), AD-12 (tokenizer and max tokens).

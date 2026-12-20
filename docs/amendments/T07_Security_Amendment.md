@@ -3,7 +3,10 @@
 - Proposed change identifier: SEC-EX-01
 - Date: 20 December 2026
 - Business authorization: Project owner explicitly approved Option B in ChatGPT.
-- Implementation and verification status: Pending.
+- Implementation and verification status: Implemented and verified for the
+  approved local synthetic-data environment; T07 accepted by the project owner
+  on 20 December 2026. The owner accepted the SQL-side encryption DMV readback
+  limitation (native error 371; no additional server permission granted).
 - Scope: Local development and demonstration with synthetic data only.
 
 ## Change and rationale

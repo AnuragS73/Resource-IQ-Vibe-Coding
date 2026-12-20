@@ -114,20 +114,22 @@ Exact versions and model availability should be validated in T02, rather than in
 | Phase | Readiness | Gate |
 |---|---|---|
 | 1 T01–T03 | Conditional authorization | G1 scope and repo confirmation before T01. T02 verify environment; T03 after T02 pass and contract approval. Disposable probes only. |
-| 2 T04–T07 | Blocked | Data/taxonomy, availability and anchor approval; fixture, database authorization, roles and gold cases. |
-| 3 T08–T10 | Blocked | Approved SQL snapshot, embedding/Chroma config, refresh and evidence policy. |
+| 2 T04–T07 | T07 ACCEPTED; remaining phase status not changed by this update | T07 runtime identity and denial of direct SELECT on all nine underlying tables were confirmed; see `sql-retrieval.md`. |
+| 3 T08–T10 | T08 READY FOR IMPLEMENTATION by owner direction; T09–T10 remain blocked | T08 was not started. T09–T10 still require their documented embedding/Chroma configuration, refresh and evidence-policy gates. |
 | 4 T11–T14 | Blocked by dependencies | Source verification, evidence UX, model adapter and live probe. |
 | 5 T15–T17 | Blocked | Context rules and deterministic expansion correction. |
 | 6 T18–T22 | Blocked | Approved scoring rubric, numerical precision and gold cases; integration of real handlers. |
 | 7 T23–T24 | Blocked by dependencies | Validated graph, UI/session rules and runtime checks. |
 | 8 T25–T27 | Blocked by dependencies | Approved evaluation thresholds, all mandatory ACs, real integration evidence and human-reviewed demo. |
 
-## 7. Final recommendation
+## 7. Final recommendation (original assessment; see owner status update below)
 
-**NO-GO for unrestricted/full application implementation.** There is no evidence that the selected package versions, database configuration or Groq/embedding setup are compatible and accessible; the existing documents deliberately leave business policy and source data unresolved. One concrete workflow specification gap concerns which employees are selected in a sized expansion. No architectural redesign is justified.
+**NO-GO for unrestricted/full application implementation.** T07 has now validated the configured SQL runtime identity, encrypted connection configuration, database access and read-only permissions. The remaining assessment does not establish that the Groq/embedding setup is compatible and accessible; the existing documents also retain later business-policy, data and workflow gates. One concrete workflow specification gap concerns which employees are selected in a sized expansion. No architectural redesign is justified.
 
-**Conditional GO** to confirm G1, perform T01 repository initialization (no runtime feature code until applicable approval), and execute the authorized T02 compatibility gate. Only proceed to each subsequent task after its dependencies, owner decisions and relevant acceptance checks are closed. Do not begin data generation, scoring or functional agent implementation simply because documents exist.
+**Owner status update (20 December 2026):** The project owner accepted T07 after the final runtime permission check and directed that T08 be marked READY FOR IMPLEMENTATION. This updates only the T07/T08 task statuses; it does not authorize T08 execution or change the remaining phase gates.
 
-After the owner confirms the proposed decisions (or supplies amendments), update the three baselines, add explicit expansion acceptance cases, complete T02, and re-review readiness before authorizing feature coding. Release is a later, separate GO/NO-GO after implementation and actual mandatory tests, not this planning review.
+**Historical conditional GO:** confirm G1, perform T01 repository initialization (no runtime feature code until applicable approval), and execute the authorized T02 compatibility gate. This recommendation predates task execution and is superseded for T07 and T08 by the owner status update below. Other tasks still require their own dependencies, owner decisions and acceptance checks.
+
+The original planning review called for confirmation of proposed decisions, baseline updates, expansion acceptance cases, T02 completion and a later readiness review. T07 is now accepted and T08 is owner-marked ready, but T08 remains unstarted and no overall release authorization is implied.
 
 **End of assessment.**
